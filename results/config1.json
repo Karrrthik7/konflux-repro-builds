@@ -1,0 +1,42 @@
+{
+  "created": "2026-02-21T08:26:17.842827929Z",
+  "architecture": "amd64",
+  "os": "linux",
+  "config": {
+    "Env": [
+      "PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin"
+    ],
+    "Cmd": [
+      "/bin/sh"
+    ],
+    "WorkingDir": "/",
+    "Labels": {
+      "io.buildah.version": "1.33.7"
+    }
+  },
+  "rootfs": {
+    "type": "layers",
+    "diff_ids": [
+      "sha256:0b44b2151d78267ab6f2c76208c3be18688f49b2b0afd6852a9533f2cce121c5",
+      "sha256:108890947616014c793f4e13c0d102718e46e31fef4deed07e037dd6bf126d64"
+    ]
+  },
+  "history": [
+    {
+      "created": "2025-10-08T11:10:40Z",
+      "created_by": "ADD alpine-minirootfs-3.19.9-x86_64.tar.gz / # buildkit",
+      "comment": "buildkit.dockerfile.v0"
+    },
+    {
+      "created": "2025-10-08T11:10:40Z",
+      "created_by": "CMD [\"/bin/sh\"]",
+      "comment": "buildkit.dockerfile.v0",
+      "empty_layer": true
+    },
+    {
+      "created": "2026-02-21T08:26:17.843699075Z",
+      "created_by": "/bin/sh -c echo \"hello world\" > /hello.txt",
+      "comment": "FROM docker.io/library/alpine:3.19"
+    }
+  ]
+}
